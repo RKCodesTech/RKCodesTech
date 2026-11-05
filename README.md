@@ -4,18 +4,18 @@
 
 ☕ Aspiring **Java Backend Developer**
 
-- 🌱 Currently learning **Spring Boot, Spring Data JPA, REST APIs, and Spring Security**
+- 🌱 Currently exploring **Spring Boot, Spring Data JPA, Hibernate, REST APIs, and Spring Security**
 - 💻 Working with **Java, Spring Framework, Spring MVC, JDBC, MySQL, HTML, CSS, and JavaScript**
-- 🧠 Practicing **Data Structures & Algorithms using Java**
-- 🔧 Tools: **Git, GitHub, Maven, Postman, Eclipse, and VS Code**
-- 🚀 Interested in building backend applications and developing strong problem-solving skills
-- 💼 Open to **Software Development Engineer (SDE) Internships** and opportunities to learn and grow    
+- 🧠 Strengthening problem-solving skills through **Data Structures & Algorithms using Java**
+- 🔧 Tools & Technologies: **Git, GitHub, Maven, Postman, Eclipse, and VS Code**
+- 🚀 Interested in developing scalable backend applications and understanding real-world software development.
+- 💼 Open to **Java Developer Internships and Software Development Engineer (SDE) opportunities**.
 
 ---
 
 # 💻 Tech Stack
 
-### 👨‍💻 Languages                   
+### 👨‍💻 Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML, CSS" />
@@ -27,7 +27,7 @@
   <img src="https://skillicons.dev/icons?i=spring,maven" alt="Spring and Maven" />
 </p>
 
-### 🗄️ Database
+### 🗄️ Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
@@ -42,7 +42,7 @@
 ### 🧠 Core Competencies
 
 - **Programming:** Java, Object-Oriented Programming (OOP)
-- **Problem Solving:** Data Structures & Algorithms
+- **DSA:** Arrays, Strings, Linked Lists, Stacks, Queues, Sorting, Problem Solving
 - **Backend Development:** Spring Framework, Spring MVC, Spring Boot, JDBC, Servlets, JSP
 - **Persistence & APIs:** Spring Data JPA, Hibernate, RESTful APIs
 - **Database:** MySQL, SQL, Relational Database Fundamentals
@@ -50,50 +50,46 @@
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RKCodesTech&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RKCodesTech&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" width="48%" />
-</p>
-
----
-
-# 🔥 GitHub Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RKCodesTech&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
-# 🚀 Projects
+# 🚀 Featured Projects
 
 ### 1. 🔐 User Authentication & Authorization Service
 
-**Status:** In Progress
+<text>**Status:** In Progress</text>
 
 **Tech Stack:** Java, Spring Boot, Spring Security, MySQL
 
-**Planned Features:**
-- User registration and login
-- Authentication and authorization
-- Role-based access control
-- Secure credential handling
-- REST API endpoints
+**Key Features:**
+- User registration and login.
+- Authentication and authorization.
+- Role-based access control (RBAC).
+- Secure password handling.
+- REST API development.
 
-### 2. 🎓 RESTful Student Management System
+### 2. 🎓 Student Management System
 
-**Status:** In Progress
+<text>**Status:** In Progress</text>
 
 **Tech Stack:** Java, Spring Boot, Spring Data JPA, MySQL, Postman
 
-**Planned Features:**
-- Create, read, update, and delete student records
-- RESTful API development
-- Database integration using Spring Data JPA
-- Pagination and custom exception handling
-- API testing with Postman
+**Key Features:**
+- CRUD operations for student records.
+- RESTful API development.
+- Database integration using Spring Data JPA.
+- Pagination and custom exception handling.
+- API testing using Postman.
+
+---
+
+# 🧩 Data Structures & Algorithms
+
+Currently practicing DSA using Java to improve problem-solving and logical thinking.
+
+- Solving problems on LeetCode.
+- Practicing Stack, Queue, Arrays, Strings, and Linked Lists.
+- Understanding time and space complexity.
+- Maintaining consistency with daily coding practice.
+
+🔗 **[Explore My DSA Repository](https://github.com/RKCodesTech/DSA-with-Java)**
 
 ---
 
@@ -114,7 +110,7 @@ Spring Framework & Spring MVC
                  ↓
 Spring Boot & Spring Data JPA
                  ↓
-REST APIs & Postman
+REST APIs & API Testing
                  ↓
 Spring Security & JWT
                  ↓
@@ -125,13 +121,30 @@ Microservices & Cloud Fundamentals
 
 # 📈 Current Focus
 
-- ☕ Strengthening **Core Java and problem-solving**
-- 🧩 Practicing **DSA and LeetCode problems**
-- 🌱 Developing backend projects using **Spring Boot**
-- 🔗 Building and testing **RESTful APIs**
-- 🗄️ Improving **SQL and database design**
-- 🔐 Learning **Spring Security and JWT authentication**
-- 💻 Maintaining consistency with coding practice and GitHub contributions
+- ☕ Strengthening Core Java and advanced Java concepts.
+- 🧠 Improving problem-solving through DSA and LeetCode.
+- 🌱 Building backend applications using Spring Boot.
+- 🔗 Developing and testing RESTful APIs.
+- 🗄️ Practicing SQL and database management.
+- 🔐 Exploring Spring Security and JWT authentication.
+- 💻 Maintaining consistency through coding practice and GitHub contributions.
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RKCodesTech&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RKCodesTech&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" width="48%" />
+</p>
+
+---
+
+# 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RKCodesTech&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
@@ -143,4 +156,4 @@ Microservices & Cloud Fundamentals
   </a>
 </p>
 
-*Always learning, building, and improving one commit at a time.* ☕
+*Building skills, solving problems, and growing one commit at a time.* ☕
