@@ -9,7 +9,7 @@
 - 🧠 Strengthening problem-solving skills through **Data Structures & Algorithms using Java**
 - 🔧 Tools & Technologies: **Git, GitHub, Maven, Postman, Eclipse, and VS Code**
 - 🚀 Interested in developing scalable backend applications and understanding real-world software development.
-- 💼 Open to **Java Developer Internships and Software Development Engineer (SDE) opportunities**.
+- 💼 Open to **Java Developer Internships and Software Development Engineer (SDE) opportunities**.          
 
 ---
 
