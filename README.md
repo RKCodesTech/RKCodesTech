@@ -6,7 +6,7 @@
 
 - 🌱 Currently exploring **Spring Boot, Spring Data JPA, Hibernate, REST APIs, and Spring Security**
 - 💻 Working with **Java, Spring Framework, Spring MVC, JDBC, MySQL, HTML, CSS, and JavaScript**
-- 🧠 Strengthening problem-solving skills through **Data Structures & Algorithms using Java**
+- 🧠 Strengthening problem-solving skills through **Data Structures & Algorithms using Java**  
 - 🔧 Tools & Technologies: **Git, GitHub, Maven, Postman, Eclipse, and VS Code**
 - 🚀 Interested in developing scalable backend applications and understanding real-world software development.
 - 💼 Open to **Java Developer Internships and Software Development Engineer (SDE) opportunities**.          
