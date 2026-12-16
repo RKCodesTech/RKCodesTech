@@ -1,37 +1,56 @@
+<!-- Animated Top Header Wave -->
 <div align="center">
-
-  <!-- Animated Typing Banner -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+RKCodesTech;Java+Backend+Developer+%7C+Spring+Boot;B.Tech+CSE+(2023%E2%80%932027);Building+Scalable+APIs+%26+Solving+DSA" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <a href="https://github.com/RKCodesTech">
-      <img src="https://img.shields.io/badge/GitHub-RKCodesTech-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <a href="https://www.linkedin.com/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://leetcode.com/">
-      <img src="https://img.shields.io/badge/LeetCode-DSA_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-    </a>
-  </p>
-
-  <p>
-    <i>"I believe in learning by building, improving through practice, and staying consistent."</i>
-  </p>
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=200&section=header&text=RKCodesTech&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" />
 </div>
 
----
+<!-- Animated Typing SVG -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Hi+%F0%9F%91%8B%2C+Welcome+to+my+GitHub+Workspace!;Building+Scalable+Java+%26+Spring+Boot+Backends;B.Tech+CSE+(2023%E2%80%932027)+%7C+DSA+%26+REST+APIs" alt="Typing SVG" />
+  </a>
+</div>
 
-### 👨‍💻 About Me
+<!-- Social & Profile View Badges -->
+<div align="center">
+  <a href="https://github.com/RKCodesTech">
+    <img src="https://img.shields.io/badge/GitHub-RKCodesTech-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-Solve_DSA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=RKCodesTech&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br/>
+
+<!-- Animated Divider Line -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+### 👨‍💻 `$ whoami` — About Me
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
 
 ```java
-public class Developer {
-    String name = "RKCodesTech";
-    String role = "Java Backend Developer";
-    String education = "B.Tech in Computer Science & Engineering (2023 - 2027)";
-    String[] coreFocus = {"Spring Boot", "RESTful APIs", "Database Design", "DSA in Java"};
-    String currentlyLearning = "Spring Security, JWT & Microservices";
+package com.rkcodestech.portfolio;
+
+public class BackendDeveloper {
+    private final String name = "RKCodesTech";
+    private final String degree = "B.Tech CSE (2023 - 2027)";
+    private final String role = "Java Backend Developer";
+
+    public String[] getCoreStack() {
+        return new String[] {
+            "Java", "Spring Boot", "Spring MVC",
+            "Spring Data JPA", "Hibernate", "MySQL", "REST APIs"
+        };
+    }
+
+    public String getCurrentMission() {
+        return "Mastering Spring Security, JWT, Microservices & DSA!";
+    }
 }
