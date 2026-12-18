@@ -54,3 +54,10 @@ public class BackendDeveloper {
         return "Mastering Spring Security, JWT, Microservices & DSA!";
     }
 }
+<!-- GitHub Streak Stats -->
+<h2 align="center">🔥 GitHub Streak</h2>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RKCodesTech&theme=tokyonight&hide_border=true&border_radius=10" 
+       alt="GitHub Streak Stats" />
+</div>
