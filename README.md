@@ -1,3 +1,4 @@
+ 
 <!-- Animated Top Header Wave -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=200&section=header&text=RKCodesTech&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" />
@@ -29,6 +30,16 @@
 <!-- Animated Divider Line -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
+<!-- GitHub Streak Stats -->
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RKCodesTech&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak Stats" />
+</div>
+
+<br/>
+
+<!-- About Me -->
 ### 👨‍💻 `$ whoami` — About Me
 
 <table>
@@ -54,10 +65,8 @@ public class BackendDeveloper {
         return "Mastering Spring Security, JWT, Microservices & DSA!";
     }
 }
-<!-- GitHub Streak Stats -->
-<h2 align="center">🔥 GitHub Streak</h2>
+```
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RKCodesTech&theme=tokyonight&hide_border=true&border_radius=10" 
-       alt="GitHub Streak Stats" />
-</div>
+    </td>
+  </tr>
+</table>
